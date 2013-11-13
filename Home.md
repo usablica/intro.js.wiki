@@ -1,1 +1,1 @@
-Welcome to the intro.js wiki!
+## [IntroJs Users](https://github.com/usablica/intro.js/wiki/IntroJs-Users)
