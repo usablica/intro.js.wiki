@@ -17,3 +17,7 @@ Visit [Wink](https://winkit.in)
 ### Legeo
 The law is complicated? Simplify them through Legeo  
 Visit [Legeo](http://legeo.pl)
+
+### DronaHQ
+Build your own enterprise app    
+Visit [DronaHQ](http://www.dronahq.com/)
