@@ -26,5 +26,5 @@ Build your own enterprise app
 Visit [DronaHQ](http://www.dronahq.com/)
 
 ### CircleHD
-Build your own enterprise app    
+Secure Video Platform for Business
 Visit [CircleHD](http://circlehd.com/)
