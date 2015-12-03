@@ -24,3 +24,7 @@ Visit [Legeo](http://legeo.pl)
 ### DronaHQ
 Build your own enterprise app    
 Visit [DronaHQ](http://www.dronahq.com/)
+
+### CircleHD
+Build your own enterprise app    
+Visit [CircleHD](http://circlehd.com/)
