@@ -151,9 +151,10 @@ introJs().setOptions({ 'skipLabel': 'Exit', 'tooltipPosition': 'right' });
 
 ###introJs.refresh()
 
-To refresh and order layers manually
+To refresh and order layers manually. This function rearranges all hints as well.
 
 **Available since**: v0.5.0
+**Last update**: v2.1.0
 
 **Returns:**
  - introJs object.
