@@ -382,4 +382,4 @@ introJs().onafterchange(function(targetElement) {
  - `hintButtonLabel`: Hint button label. Default: 'Got it'
 
 
-See [setOption](https://github.com/usablica/intro.js/#introjssetoptionoption-value) to see an example.
+See [setOption](#introjssetoptionoption-value) to see an example.
