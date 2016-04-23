@@ -181,6 +181,22 @@ introJs().addHints();
 
 -----
 
+###introJs.hideHint(stepId)
+
+Hides the hint with given `stepId`. The `stepId` is an `integer` and it's the value of `data-step` attribute on the hint element.
+
+**Available since**: v2.1
+
+**Returns:**
+ - introJs object.
+
+**Example:**
+```javascript
+introJs().hideHint(0); //you should pass the id of the hint (the `data-step` attribute).
+````
+
+-----
+
 ###introJs.onhintclick(providedCallback)
 
 Invkoes given function when user clicks on one of hints.
