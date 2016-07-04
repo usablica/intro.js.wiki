@@ -198,6 +198,22 @@ introJs().hideHint(0); //you should pass the id of the hint (the `data-step` att
 
 -----
 
+###introJs.hideHints()
+
+Hides all hints on the page.
+
+**Available since**: v2.2
+
+**Returns:**
+ - introJs object.
+
+**Example:**
+```javascript
+introJs().hideHints();
+````
+
+-----
+
 ###introJs.onhintclick(providedCallback)
 
 Invkoes given function when user clicks on one of hints.
