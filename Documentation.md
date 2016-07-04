@@ -1,6 +1,3 @@
-
-
-
 ## API
 
 ###introJs([targetElm])
@@ -413,6 +410,8 @@ introJs().onafterchange(function(targetElement) {
  - `disableInteraction`: Disable an interaction inside element or not, `true` or `false`
  - `hintPosition`: Hint position. Default: `top-middle`
  - `hintButtonLabel`: Hint button label. Default: 'Got it'
+ - `hintButtonLabel`: Hint button label. Default: 'Got it'
+ - `hintAnimation`: To add animation to hints or not. Default: `true`
 
 
 See [setOption](#introjssetoptionoption-value) to see an example.
