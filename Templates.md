@@ -1,6 +1,6 @@
 # Classic
 
-<p align="center"><img src="http://usablica.github.io/intro.js/img/themes/classic.png"></p>  
+<p align="center"><img src="http://introjs.com/img/themes/classic.png"></p>  
 
 Current default IntroJS template.
 
@@ -10,7 +10,7 @@ Current default IntroJS template.
 
 # Royal
 
-<p align="center"><img src="http://usablica.github.io/intro.js/img/themes/royal.png"></p>  
+<p align="center"><img src="http://introjs.com/img/themes/royal.png"></p>  
 
 Fixed tooltip bar to footer.
 
@@ -20,7 +20,7 @@ Fixed tooltip bar to footer.
 
 # Nassim
 
-<p align="center"><img src="http://usablica.github.io/intro.js/img/themes/nassim.png"></p>  
+<p align="center"><img src="http://introjs.com/img/themes/nassim.png"></p>  
 
 **By Hossein Emrani**
 
@@ -28,6 +28,6 @@ Fixed tooltip bar to footer.
 
 # Nazanin
 
-<p align="center"><img src="http://usablica.github.io/intro.js/img/themes/nazanin.png"></p>  
+<p align="center"><img src="http://introjs.com/img/themes/nazanin.png"></p>  
 
 **By Hossein Emrani**
