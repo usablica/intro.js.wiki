@@ -408,7 +408,7 @@ introJs().onafterchange(function(targetElement) {
  - `showBullets`: Show introduction bullets or not, `true` or `false`
  - `showProgress`: Show introduction progress or not, `true` or `false`
  - `scrollToElement`: Auto scroll to highlighted element if it's outside of viewport, `true` or `false`
- - `overlayOpacity`: Adjust the overlay opacity, `Number`
+ - `overlayOpacity`: Adjust the overlay opacity, `Number` between `0` and `1`
  - `disableInteraction`: Disable an interaction inside element or not, `true` or `false`
  - `hintPosition`: Hint position. Default: `top-middle`
  - `hintButtonLabel`: Hint button label. Default: 'Got it'
