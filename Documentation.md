@@ -213,7 +213,7 @@ introJs().addHints();
 
 ###introJs.showHint(hintId)
 
-Show the hint with give `hintId`.
+Show the hint with given `hintId`.
 
 **Example:**
 ```javascript
