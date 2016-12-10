@@ -55,6 +55,32 @@ introJs().goToStep(2).start(); //starts introduction from step 2
 
 -----
 
+###introJs.addStep(options)
+
+Add a new step to introJs.
+
+**Example:**
+```javascript
+introJs().addStep({
+    element: document.querySelectorAll('#step2')[0],
+    intro: "Ok, wasn't that fun?",
+    position: 'right'
+});
+```
+
+###introJs.addSteps(steps)
+
+Add a new step to introJs.
+
+**Example:**
+```javascript
+introJs().addStep([{
+    element: document.querySelectorAll('#step2')[0],
+    intro: "Ok, wasn't that fun?",
+    position: 'right'
+}]);
+```
+
 ###introJs.nextStep()
 
 Go to next step of introduction.
