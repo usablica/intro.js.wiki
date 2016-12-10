@@ -1,1 +1,1 @@
-** We have moved the documentation to http://introjs.com/docs**
+**We have moved the documentation to http://introjs.com/docs**
