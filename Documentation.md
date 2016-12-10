@@ -68,6 +68,8 @@ introJs().addStep({
 });
 ```
 
+-----
+
 ###introJs.addSteps(steps)
 
 Add a new step to introJs.
@@ -80,6 +82,8 @@ introJs().addSteps([{
     position: 'right'
 }]);
 ```
+
+-----
 
 ###introJs.nextStep()
 
