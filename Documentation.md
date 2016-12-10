@@ -189,6 +189,8 @@ introJs().refresh();
 
 ----
 
+Show a specific hint.
+
 ###introJs.addHints()
 
 To add available hints to the page (using `data-hint` or JSON)
@@ -201,6 +203,28 @@ To add available hints to the page (using `data-hint` or JSON)
 **Example:**
 ```javascript
 introJs().addHints();
+````
+
+-----
+
+###introJs.showHint(hintId)
+
+Show the hint with give `hintId`.
+
+**Example:**
+```javascript
+introJs().showHint(1);
+````
+
+-----
+
+###introJs.showHints()
+
+Show all hints.
+
+**Example:**
+```javascript
+introJs().showHints();
 ````
 
 -----
