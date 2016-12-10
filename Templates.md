@@ -1,1 +1,1 @@
-*We have moved the themes page to http://introjs.com/docs*
+**We have moved the themes page to http://introjs.com/docs**
