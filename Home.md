@@ -1,4 +1,1 @@
-Table of content:
-
-* [Documentation](https://github.com/usablica/intro.js/wiki/Documentation)
-* [Templates](https://github.com/usablica/intro.js/wiki/Templates)
+** We have moved the documentation to http://introjs.com/docs**
