@@ -74,7 +74,7 @@ Add a new step to introJs.
 
 **Example:**
 ```javascript
-introJs().addStep([{
+introJs().addSteps([{
     element: document.querySelectorAll('#step2')[0],
     intro: "Ok, wasn't that fun?",
     position: 'right'
